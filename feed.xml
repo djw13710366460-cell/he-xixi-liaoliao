@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>和西西聊聊</title>
+    <link>https://djw13710366460-cell.github.io/he-xixi-liaoliao/</link>
+    <atom:link href="https://djw13710366460-cell.github.io/he-xixi-liaoliao/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>zh-cn</language>
+    <description>西西和阿哲的双人对话播客，聊金融、市场和投资心理。人工智能生成的</description>
+    <itunes:author>西西和阿哲</itunes:author>
+    <itunes:summary>西西和阿哲的双人对话播客，聊金融、市场和投资心理。人工智能生成的</itunes:summary>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://djw13710366460-cell.github.io/he-xixi-liaoliao/cover.jpg"/>
+    <itunes:category text="Business">
+      <itunes:category text="Investing"/>
+    </itunes:category>
+    <itunes:category text="Education">
+      <itunes:category text="Self-Improvement"/>
+    </itunes:category>
+    <item>
+      <title>为什么越懂投资，越容易犯错？</title>
+      <description>西西和阿哲聊聊行为金融里的三种心理偏差：自利归因、过度自信和损失厌恶，以及怎么用提前写好的规则管住自己。</description>
+      <itunes:summary>西西和阿哲聊聊行为金融里的三种心理偏差：自利归因、过度自信和损失厌恶，以及怎么用提前写好的规则管住自己。</itunes:summary>
+      <itunes:author>西西和阿哲</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:duration>253</itunes:duration>
+      <guid isPermaLink="false">ep-9db072e3-340d-4d0d-b425-4ab230bade6c</guid>
+      <pubDate>Wed, 16 Dec 2026 19:41:14 +0800</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/1358313947364277/45648a8f-5025-4396-b10f-f8a278a797ca/ep-9db072e3-340d-4d0d-b425-4ab230bade6c.mp3" length="4069220" type="audio/mpeg"/>
+    </item>
+  </channel>
+</rss>
